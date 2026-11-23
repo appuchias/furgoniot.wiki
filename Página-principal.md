@@ -35,4 +35,4 @@ El proyecto consiste en un sistema IoT para automatizar el mantenimiento de una 
 
 ## Diagrama de arquitectura cloud
 
-<img width="1240" height="1000" alt="arquitectura_cloud" src="https://github.com/user-attachments/assets/5ef14348-73ff-46f2-9740-e3dcd60ec9b4" />
+<img width="1240" alt="arquitectura_cloud" src="https://github.com/user-attachments/assets/5ef14348-73ff-46f2-9740-e3dcd60ec9b4" />
