@@ -1,6 +1,6 @@
 # Grupo II UDC
 
-## FurgonIoT
+# FurgonIoT
 
 El grupo consta de los siguientes miembros y sus respectivos roles:
 
@@ -12,7 +12,7 @@ El grupo consta de los siguientes miembros y sus respectivos roles:
 El proyecto consiste en un sistema IoT para automatizar el mantenimiento de una furgoneta habitable o caravana. Permite ventilar el espacio para regular la temperatura y humedad interior y la concentración de CO2 en el aire. Además, contempla la regulación de persianas o cortinas para limitar la luz exterior y de un módulo para asistir con la inclinación, consistente en un acelerómetro y una pantalla indicadora, de modo que el vehículo se aparque nivelado.
 
 
-### Sensores y actuadores requeridos
+## Sensores y actuadores requeridos
 
 #### Ventilación de la caravana
 
@@ -32,3 +32,7 @@ El proyecto consiste en un sistema IoT para automatizar el mantenimiento de una 
 
  - Acelerómetro
  - Pantalla LCD
+
+## Diagrama de arquitectura cloud
+
+<img width="1240" height="1000" alt="arquitectura_cloud" src="https://github.com/user-attachments/assets/5ef14348-73ff-46f2-9740-e3dcd60ec9b4" />
