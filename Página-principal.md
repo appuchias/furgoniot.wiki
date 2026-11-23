@@ -25,6 +25,7 @@ El proyecto consiste en un sistema IoT para automatizar el mantenimiento de una 
  - Sensor de iluminación (usaremos el que ya tenemos)
  - RTC
  - Módulo GPS
+ - Actuadore de persianas
  - 2 finales de carrera
 
 #### Medición de la inclinación
