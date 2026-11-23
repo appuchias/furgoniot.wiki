@@ -4,9 +4,9 @@
 
 El grupo consta de los siguientes miembros y sus respectivos roles:
 
- - **CEO**: Adrián Concheiro Garea
- - **TDB**: Pablo Fernández Fernández
- - **TDB**: Diego Losada Gómez
+  - **CEO**: Adrián Concheiro Garea. Coordinación de proyecto y documentación.
+ - **Jefe de programación**: Pablo Fernández Fernández. Coordinador de área software.
+ - **Jefe de diseño hardware**: Diego Losada Gómez. Coordinador de areá hardware.
 
 
 El proyecto consiste en un sistema IoT para automatizar el mantenimiento de una furgoneta habitable o caravana. Permite ventilar el espacio para regular la temperatura y humedad interior y la concentración de CO2 en el aire. Además, contempla la regulación de persianas o cortinas para limitar la luz exterior y de un módulo para asistir con la inclinación, consistente en un acelerómetro y una pantalla indicadora, de modo que el vehículo se aparque nivelado.
