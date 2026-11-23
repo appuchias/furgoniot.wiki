@@ -34,8 +34,7 @@ El proyecto consiste en un sistema IoT para automatizar el mantenimiento de una 
  - Pantalla LCD
 
 ## Diagrama de arquitectura cloud
-
-<img width="1240" alt="arquitectura_cloud" src="https://github.com/user-attachments/assets/5ef14348-73ff-46f2-9740-e3dcd60ec9b4" />
+<img width="1240" height="1000" alt="arquitectura_cloud (2)" src="https://github.com/user-attachments/assets/f42b9f32-a541-4f2e-bc4a-fb84f08b6c6a" />
 
 ## Implementación de simulación
 Para poder implementar una simulación previa a la implementación del prototipo, se crean flujos de datos, tal y como se indican en el diagrama anterior, de sensores simulados a través de mydevices.com y un broker MQTT de prueba disponible en test.mosquitto.org.
@@ -44,3 +43,6 @@ Se simulan los mismos dispositivos que se necesitarán en el prototipo final
 <img width="1890" height="931" alt="Captura de pantalla do 2026-11-23 19-23-57" src="https://github.com/user-attachments/assets/3ebc910d-75b7-4a31-8f87-575fff3b2281" />
 Además de crear los dispositivos se crea un conector mqtt con un topic (devices/furgoniot/testout) de prueba en el servidor abierto de mosquitto 
 <img width="1890" height="931" alt="Captura de pantalla do 2026-11-23 19-39-32" src="https://github.com/user-attachments/assets/5462faec-aa7f-4ecf-a13f-f4eb07804204" />
+Una vez que los dispositivos simulados están emitiendo datos através del broker MQTT, se crea un flujo en NodeRed para recibir lo publicado en el mis
+<img width="1890" height="931" alt="Captura de pantalla do 2026-11-23 19-26-21" src="https://github.com/user-attachments/assets/c955024b-604b-4465-a6af-8cc97a27ccc7" />
+mo topic y se conecta con un debuger para comprobar la información recibida
