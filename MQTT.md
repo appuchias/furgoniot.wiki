@@ -1,15 +1,17 @@
 # Conexión MQTT
-As comunicacións dos dispositivos serán feitas mediante o protocolo MQTT. Neste documento recóllense as configuracións relevantes do sistema
+Las comunicaciones de los dispositivos se realizarán mediante el protocolo MQTT. En este documento se recogen las configuraciones relevantes del sistema.
+
 ## Broker
-Datos de conexión co broker:
-* Enderezo do broker: _test.mosquitto.org_
-* Porto: 1883
-* Credenciais: #TODO
+Datos de conexión con el broker:
+* Dirección del broker: _test.mosquitto.org_
+* Puerto: 1883
+* Credenciales: #TODO
+
 ## Topics
-* Control led ESP32 de probas: _devices/furgoniot/testled_
+* Control LED ESP32 de pruebas: _devices/furgoniot/testled_
   * Comandos admitidos:
-    * _on_: acende o led
-    * _off_: apaga o led
-* Sensores ESP32 de probas: _devices/furgoniot/testout_
-  * información incluída:
-    * _ValorProba: {n}_ sendo n un número enteiro
+    * _on_: enciende el LED
+    * _off_: apaga el LED
+* Sensores ESP32 de pruebas: _devices/furgoniot/testout_
+  * Información incluida:
+    * _ValorProba: {n}_ siendo n un número entero   
