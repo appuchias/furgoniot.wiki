@@ -19,8 +19,3 @@ Datos de conexión con el broker:
   * Información incluida:
     * Se simulan todo tipo de sensores con características similares a las del producto final y desde mydevices.com envían diferentes tipos de información en función del tipo de dispositivo. En la implementación final se seguirá un esquema parecido
 
-Para las pruebas se empleó el siguiente nodo:
-<img width="3072" alt="PXL_20261129_113646531" src="https://github.com/user-attachments/assets/3a15b8e8-99fa-45cf-9255-39501de44178" />
-
-Una vez conectado el nodo con Node-RED, se puede observar el LED verde de la placa encendido desde el dashboard y las mediciones enviadas por MQTT:
-<img width="3072" alt="PXL_20261129_114112472" src="https://github.com/user-attachments/assets/5d387320-0ec6-4788-8464-7a72299f7b3f" />
