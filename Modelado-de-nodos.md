@@ -1,23 +1,23 @@
-#Nodo 1
+# Nodo 1
 
-##Deseño prototipo
+## Deseño prototipo
 
-##Esquemático
+## Esquemático
 
-##PCB
+## PCB
 
-#Nodo 2
+# Nodo 2
 
-##Deseño prototipo
+## Deseño prototipo
 
-##Esquemático
+## Esquemático
 
-##PCB
+## PCB
 
-#Nodo 3
+# Nodo 3
 
-##Deseño prototipo
+## Deseño prototipo
 
-##Esquemático
+## Esquemático
 
-##PCB
+## PCB
