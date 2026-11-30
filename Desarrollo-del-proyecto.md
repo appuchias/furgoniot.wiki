@@ -24,3 +24,32 @@ Para las pruebas se empleó el siguiente nodo con una conexión de un sensor de 
 
 Una vez conectado el nodo con Node-RED, se puede observar el LED verde de la placa encendido desde el dashboard y las mediciones enviadas por MQTT:
 <img width="657" alt="led del nodo respondiendo a señales y topics recibidos en debug de node" src="https://github.com/user-attachments/assets/5d387320-0ec6-4788-8464-7a72299f7b3f" />
+
+# Paso de nube de prueba a equipo local de prueba
+Una vez que se comprueba que el sistema funciona de manera coordinada, se pasa de los dispositivos virtuales a prototipos de los nodos finales. Paralelamente al desarrollo del código que controla la lógica de los [nodos](https://github.com/appuchias/furgoniot/wiki/Modelado-de-nodos), se realiza una nueva simulación de la infraestructura pero en equipos locales. Para eso, es necesario montar un servidor de node-red y un broker MQTT en uno de los equipos de desarrollo. 
+Se despliega, mediante contenedores docker, los servicios necesarios. Se muestra, a continuación, el archivo de configuración que permite levantar el sistema:
+~~~services:
+    node-red:
+        image: nodered/node-red:latest-minimal
+        # container_name: mynodered
+        # stdin_open: true
+        # tty: true
+        ports:
+            - 1880:1880
+        volumes:
+            - ./nodered_data:/data
+    eclipse-mosquitto:
+        image: eclipse-mosquitto
+        # stdin_open: true
+        # tty: true
+        ports:
+            - 1883:1883
+        volumes:
+            - ./mosquitto_config:/mosquitto/config
+~~~
+Una vez levantado el sistema, se exporta la configuración de los flujos creados en node y se modifican las configuraciones para que la conexión de los equipos al broker se hagan mediante la ip local.
+A continuación se pueden ver capturas de node-red ejecutada en red local y el funcionamento del broker local:
+<img width="596" alt="node-red ejecutándose en red local" src="https://github.com/user-attachments/assets/27a17ec2-f13b-4bb1-bacb-79a9c318dd84" />
+
+
+<img width="592" alt="captura de recepción de mensajes MQTT" src="https://github.com/user-attachments/assets/80a39a7f-eb5a-4e80-aeae-e9424d60cdc7" />
