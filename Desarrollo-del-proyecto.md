@@ -20,7 +20,7 @@ Por último se crea un panel de prueba con un nodo de dashboard 2.0 de node red
 ## Simulación de conexión con nodo real de prueba
 Para las pruebas se empleó el siguiente nodo con una conexión de un sensor de temperatura y humedad DHT11 a un ESP32 dfrobot_firebeetle2_esp32s3. El nodo ESP envía mediante los topics definidos en la página [MQTT](https://github.com/appuchias/furgoniot/wiki/MQTT) la información de humedad y temperatura leída. A si mismo, se prueba el led incorporado en la placa como actuador controlado remotamente mediante un panel en node que envía la señal de encendido y apagado al ESP
 
-<img width="957" alt="foto del sensor DHT11" src="https://github.com/user-attachments/assets/3a15b8e8-99fa-45cf-9255-39501de44178" />
+<img width="450" alt="foto del sensor DHT11" src="https://github.com/user-attachments/assets/3a15b8e8-99fa-45cf-9255-39501de44178" />
 
 Una vez conectado el nodo con Node-RED, se puede observar el LED verde de la placa encendido desde el dashboard y las mediciones enviadas por MQTT:
 <img width="657" alt="led del nodo respondiendo a señales y topics recibidos en debug de node" src="https://github.com/user-attachments/assets/5d387320-0ec6-4788-8464-7a72299f7b3f" />
@@ -49,7 +49,7 @@ Se despliega, mediante contenedores docker, los servicios necesarios. Se muestra
 ~~~
 Una vez levantado el sistema, se exporta la configuración de los flujos creados en node y se modifican las configuraciones para que la conexión de los equipos al broker se hagan mediante la ip local.
 A continuación se pueden ver capturas de node-red ejecutada en red local y el funcionamento del broker local:
-<img width="596" alt="node-red ejecutándose en red local" src="https://github.com/user-attachments/assets/27a17ec2-f13b-4bb1-bacb-79a9c318dd84" />
+<img width="1890" alt="node-red ejecutándose en red local" src="https://github.com/user-attachments/assets/27a17ec2-f13b-4bb1-bacb-79a9c318dd84" />
 
 
 <img width="592" alt="captura de recepción de mensajes MQTT" src="https://github.com/user-attachments/assets/80a39a7f-eb5a-4e80-aeae-e9424d60cdc7" />
