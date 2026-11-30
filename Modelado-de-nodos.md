@@ -3,15 +3,14 @@
 
 ## Diseño del prototipo
 
-<img src="https://github.com/user-attachments/assets/3667e7a8-b9b7-47fa-8c49-632c99e8e8fc" width="650" alt="NodoVentilacion_bb">
+<img width="650" alt="NodoVentilacion_bb" src="https://github.com/user-attachments/assets/9ddd8d65-b377-4004-a84a-aaf567b17b0c" />
+
 
 ## Esquemático
-
-<img src="https://github.com/user-attachments/assets/d54455b6-4b17-4ffd-89ca-b6055573172d" width="450" alt="NodoVentilacion_schem">
+<img width="650" alt="NodoVentilacion_schem" src="https://github.com/user-attachments/assets/22d60964-ac86-4e07-bdd7-51a1885c5477" />
 
 ## PCB
-
-<img src="https://github.com/user-attachments/assets/1ecfa05c-2d95-44b5-baca-e62790431216" width="650" alt="NodoVentilacion_pcb">
+<img width="650" alt="NodoVentilacion_pcb" src="https://github.com/user-attachments/assets/892d96b3-014d-4727-8963-035740b5770a" />
 
 
 # Nodo 2: Regulación de la iluminación
