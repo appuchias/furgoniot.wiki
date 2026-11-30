@@ -23,7 +23,7 @@ Para las pruebas se empleó el siguiente nodo con una conexión de un sensor de 
 <img width="450" alt="foto del sensor DHT11" src="https://github.com/user-attachments/assets/3a15b8e8-99fa-45cf-9255-39501de44178" />
 
 Una vez conectado el nodo con Node-RED, se puede observar el LED verde de la placa encendido desde el dashboard y las mediciones enviadas por MQTT:
-<img width="657" alt="led del nodo respondiendo a señales y topics recibidos en debug de node" src="https://github.com/user-attachments/assets/5d387320-0ec6-4788-8464-7a72299f7b3f" />
+<img width="459" alt="led del nodo respondiendo a señales y topics recibidos en debug de node" src="https://github.com/user-attachments/assets/5d387320-0ec6-4788-8464-7a72299f7b3f" />
 
 # Paso de nube de prueba a equipo local de prueba
 Una vez que se comprueba que el sistema funciona de manera coordinada, se pasa de los dispositivos virtuales a prototipos de los nodos finales. Paralelamente al desarrollo del código que controla la lógica de los [nodos](https://github.com/appuchias/furgoniot/wiki/Modelado-de-nodos), se realiza una nueva simulación de la infraestructura pero en equipos locales. Para eso, es necesario montar un servidor de node-red y un broker MQTT en uno de los equipos de desarrollo. 
