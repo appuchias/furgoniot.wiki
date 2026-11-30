@@ -12,6 +12,9 @@
 ## PCB
 <img width="650" alt="NodoVentilacion_pcb" src="https://github.com/user-attachments/assets/892d96b3-014d-4727-8963-035740b5770a" />
 
+## Prototipo
+<img width="650" alt="prototipo del nodo de ventilación" src="https://github.com/user-attachments/assets/4558c62d-4cbd-4140-96b0-c675e041bdce" />
+
 
 # Nodo 2: Regulación de la iluminación
 
