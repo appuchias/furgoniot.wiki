@@ -1,4 +1,4 @@
-## Implementación de simulación
+# Simulación inicial
 Para poder implementar una simulación previa a la implementación del prototipo, se crean flujos de datos, tal y como se indican en el diagrama anterior, de sensores simulados a través de mydevices.com y un broker MQTT de prueba disponible en test.mosquitto.org.
 
 Las configuraciones MQTT de la fase de prueba, están en la [página](https://github.com/appuchias/furgoniot/wiki/MQTT) donde se registran el resto de topics y mensages admitidas
@@ -17,7 +17,7 @@ Además se realiza el mismo proceso de conexión con un debug de datos enviados 
 Por último se crea un panel de prueba con un nodo de dashboard 2.0 de node red
 <img width="957" alt="panel de nodered con boton slider e gráfica de proba" src="https://github.com/user-attachments/assets/f8edcc6e-b489-4dd2-a633-d3445f54334d" />
 
-### Simulación de conexión con nodo real de prueba
+## Simulación de conexión con nodo real de prueba
 Para las pruebas se empleó el siguiente nodo con una conexión de un sensor de temperatura y humedad DHT11 a un ESP32 dfrobot_firebeetle2_esp32s3. El nodo ESP envía mediante los topics definidos en la página [MQTT](https://github.com/appuchias/furgoniot/wiki/MQTT) la información de humedad y temperatura leída. A si mismo, se prueba el led incorporado en la placa como actuador controlado remotamente mediante un panel en node que envía la señal de encendido y apagado al ESP
 
 <img width="957" alt="foto del sensor DHT11" src="https://github.com/user-attachments/assets/3a15b8e8-99fa-45cf-9255-39501de44178" />
