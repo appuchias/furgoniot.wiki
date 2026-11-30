@@ -20,19 +20,19 @@ Datos de conexión con el broker:
        * _on_: enciende el ventilador
        * _off_: apaga el ventilador
   * publicaciones:
-    * _furgoniot/ventilacion/temp/int/
+    * _furgoniot/ventilacion/temp/int/_
       valor publicado:
         * numero con 2 decimales: temperatura medida en ºC
     * _furgoniot/ventilacion/temp/ext/
       valor publicado:
         * numero con 2 decimales: temperatura medida en ºC
-    * _furgoniot/ventilacion/humd/int/
+    * _furgoniot/ventilacion/humd/int/_
       valor publicado:
         * numero entero: humedad relativa medida en %
-    * _furgoniot/ventilacion/humd/ext/
+    * _furgoniot/ventilacion/humd/ext/_
       valor publicado:
         * numero entero: humedad relativa medida en %
-    * _furgoniot/ventilacion/CO2/
+    * _furgoniot/ventilacion/CO2/_
       valor publicado:
         * numero entero: cantidad de CO2 medida en ppm
 ### Nodo iluminación:
@@ -40,21 +40,21 @@ Datos de conexión con el broker:
     * _furgoniot/iluminacion/set/persiana_
       Comandos admitidos:
        * _abrir_: abre persiana hasta final de carrera o señal de stop
-       * _cerrar: cierra persiana hasta final de carrera o señal de stop
+       * _cerrar_: cierra persiana hasta final de carrera o señal de stop
        * _stop_: si se está abriendo o cerrando la persian, para antes del fin de carrera
   * publicaciones:
-    * _furgoniot/iluminacion/lux/
+    * _furgoniot/iluminacion/lux/_
       valor publicado:
         * numero entero: iluminaciń medida en lux
 ### Nodo inclinación:
   * subscriciones:
-    * _furgoniot/inclinacion/set/info
+    * _furgoniot/inclinacion/set/info_
       Comandos admitidos:
        * mensaje de texto para publicar en pantalla led
   * publicaciones:
-    * _furgoniot/iluminacion/tiltx/
+    * _furgoniot/iluminacion/tiltx/_
       valor publicado:
         * numero entero: inclinación en grados positiva o negativa con respecto al eje partes trasera y delantera
-    * _furgoniot/iluminacion/tilty/
+    * _furgoniot/iluminacion/tilty/_
       valor publicado:
         * numero entero: inclinación en grados positiva o negativa con respecto al eje partes derecha e izquierda
