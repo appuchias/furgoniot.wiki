@@ -23,6 +23,7 @@ Para las pruebas se empleó el siguiente nodo con una conexión de un sensor de 
 <img width="450" alt="foto del sensor DHT11" src="https://github.com/user-attachments/assets/3a15b8e8-99fa-45cf-9255-39501de44178" />
 
 Una vez conectado el nodo con Node-RED, se puede observar el LED verde de la placa encendido desde el dashboard y las mediciones enviadas por MQTT:
+
 <img width="459" alt="led del nodo respondiendo a señales y topics recibidos en debug de node" src="https://github.com/user-attachments/assets/5d387320-0ec6-4788-8464-7a72299f7b3f" />
 
 # Paso de nube de prueba a equipo local de prueba
