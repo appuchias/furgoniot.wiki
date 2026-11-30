@@ -23,7 +23,7 @@ Datos de conexión con el broker:
     * _furgoniot/ventilacion/temp/int/_
       valor publicado:
         * numero con 2 decimales: temperatura medida en ºC
-    * _furgoniot/ventilacion/temp/ext/
+    * _furgoniot/ventilacion/temp/ext/_
       valor publicado:
         * numero con 2 decimales: temperatura medida en ºC
     * _furgoniot/ventilacion/humd/int/_
