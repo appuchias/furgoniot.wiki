@@ -7,11 +7,54 @@ Datos de conexión con el broker:
 * Puerto: 1883
 
 ## Topics
-* Control LED ESP32 de pruebas: 
-   *subscricións:
-    *_furgoniot/[nodoID]/set/testled_
+### Todos los nodos: 
+   * subscriciones:
+     * _furgoniot/[nodoID]/set/testled_
+       Comandos admitidos:
+       * _on_: enciende el LED
+       * _off_: apaga el LED
+### Nodo ventilación:
+  * subscriciones:
+    * _furgoniot/ventilacion/set/ventilador_
       Comandos admitidos:
-      * _on_: enciende el LED
-      * _off_: apaga el LED
-* Nodo ventilación:
-
+       * _on_: enciende el ventilador
+       * _off_: apaga el ventilador
+  * publicaciones:
+    * _furgoniot/ventilacion/temp/int/
+      valor publicado:
+        * numero con 2 decimales: temperatura medida en ºC
+    * _furgoniot/ventilacion/temp/ext/
+      valor publicado:
+        * numero con 2 decimales: temperatura medida en ºC
+    * _furgoniot/ventilacion/humd/int/
+      valor publicado:
+        * numero entero: humedad relativa medida en %
+    * _furgoniot/ventilacion/humd/ext/
+      valor publicado:
+        * numero entero: humedad relativa medida en %
+    * _furgoniot/ventilacion/CO2/
+      valor publicado:
+        * numero entero: cantidad de CO2 medida en ppm
+### Nodo iluminación:
+  * subscriciones:
+    * _furgoniot/iluminacion/set/persiana_
+      Comandos admitidos:
+       * _abrir_: abre persiana hasta final de carrera o señal de stop
+       * _cerrar: cierra persiana hasta final de carrera o señal de stop
+       * _stop_: si se está abriendo o cerrando la persian, para antes del fin de carrera
+  * publicaciones:
+    * _furgoniot/iluminacion/lux/
+      valor publicado:
+        * numero entero: iluminaciń medida en lux
+### Nodo inclinación:
+  * subscriciones:
+    * _furgoniot/inclinacion/set/info
+      Comandos admitidos:
+       * mensaje de texto para publicar en pantalla led
+  * publicaciones:
+    * _furgoniot/iluminacion/tiltx/
+      valor publicado:
+        * numero entero: inclinación en grados positiva o negativa con respecto al eje partes trasera y delantera
+    * _furgoniot/iluminacion/tilty/
+      valor publicado:
+        * numero entero: inclinación en grados positiva o negativa con respecto al eje partes derecha e izquierda
