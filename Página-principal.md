@@ -33,4 +33,4 @@ El proyecto consiste en un sistema IoT para automatizar el mantenimiento de una 
  - Pantalla LCD
 
 ## Diagrama de arquitectura cloud
-<img width="1240" height="1000" alt="arquitectura_cloud del proyecto" src="https://github.com/user-attachments/assets/f42b9f32-a541-4f2e-bc4a-fb84f08b6c6a" />
+<img width="1240" height="1000" alt="arquitectura cloud del proyecto" src="https://github.com/user-attachments/assets/04f65bba-25e9-487c-97fb-d0a879f6f2bf" />
