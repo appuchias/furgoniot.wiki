@@ -54,3 +54,28 @@ A continuación se pueden ver capturas de node-red ejecutada en red local y el f
 
 
 <img width="592" alt="captura de recepción de mensajes MQTT" src="https://github.com/user-attachments/assets/80a39a7f-eb5a-4e80-aeae-e9424d60cdc7" />
+
+## Dashboard de control de actuadores
+
+Una vez tenemos desplegados Node-RED y el broker MQTT en local, se realiza una prueba para comprobar que es posible controlar los actuadores desde el dashboard. Para ello, se utiliza como ejemplo el relé encargado de encender y apagar el ventilador del nodo de ventilación y se crea el siguiente flujo en Node-RED que permite enviar los mensajes on y off a través del topic MQTT furgoniot/ventilacion/set/ventilador.
+
+<p align="center">
+  <img width="850" alt="Flujo de Node-RED" src="https://github.com/user-attachments/assets/69742748-a407-4cf7-bb98-e1500d3063b6" />
+</p>
+
+Para esta prueba, se sustituye el ventilador por una bombilla, de manera que se pueda comprobar visualmente la activación y desactivación del relé.
+
+<p align="center">
+  <img width="300" alt="Montaje del nodo" src="https://github.com/user-attachments/assets/73ac8e1d-f91e-4022-b203-ec8f56c6fbc5" />
+</p>
+
+A continuación, se muestra el funcionamiento del sistema, encendiendo y apagando la bombilla mediante el interruptor del dashboard.
+
+<p align="center">
+  <img width="280" alt="Prueba de funcionamiento" src="https://github.com/user-attachments/assets/e55d3562-b6a6-42be-9913-4a780c0fa3a8" />
+  <img width="280" alt="Prueba de funcionamiento" src="https://github.com/user-attachments/assets/dad6f2cc-6a29-4496-b253-b43a27aa19de" />
+</p>
+
+<p align="center">
+  <img width="400" alt="Dashboard de control" src="https://github.com/user-attachments/assets/70f19bab-769c-4d78-b9fe-80020bb04097" />
+</p>
