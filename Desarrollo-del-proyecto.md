@@ -90,5 +90,6 @@ En el equipo dedicado, se instala el sistema operativo propio del fabricante,  R
 
 ### Mosquitto
 Este software está disponible en el repositorio oficial y se puede instalar, junto con un cliente de prueba, mediante apt:
-"""sudo apt install -y mosquitto mosquitto-clients"""
+
+~~~sudo apt install -y mosquitto mosquitto-clients~~~
 
