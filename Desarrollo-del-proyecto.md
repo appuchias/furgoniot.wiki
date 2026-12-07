@@ -79,3 +79,16 @@ A continuación, se muestra el funcionamiento del sistema, encendiendo y apagand
 <p align="center">
   <img width="400" alt="Dashboard de control" src="https://github.com/user-attachments/assets/70f19bab-769c-4d78-b9fe-80020bb04097" />
 </p>
+
+# Paso a nube local
+Con el mismo sistema que en el paso anterio, se procede ahora a pasar el sistema de nube, desde el equipo de desarrollo, a un equipo dedicado, en este caso una raspberry pi 5.
+
+## Software
+
+### Sistema operativo
+En el equipo dedicado, se instala el sistema operativo propio del fabricante,  Raspberry Pi OS, que está basado en una versión ARM64 de Debian. Este sistma operativo ofrece en su primera ejecución un menú de configuración que deja configurada la red y el equipo con todo lo necesario para instalar el software necesario.
+
+### Mosquitto
+Este software está disponible en el repositorio oficial y se puede instalar, junto con un cliente de prueba, mediante apt:
+"""sudo apt install -y mosquitto mosquitto-clients"""
+
