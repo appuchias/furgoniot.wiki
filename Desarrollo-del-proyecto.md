@@ -91,5 +91,40 @@ En el equipo dedicado, se instala el sistema operativo propio del fabricante,  R
 ### Mosquitto
 Este software está disponible en el repositorio oficial y se puede instalar, junto con un cliente de prueba, mediante apt:
 
-~~~sudo apt install -y mosquitto mosquitto-clients~~~
+~~~
+sudo apt install -y mosquitto mosquitto-clients
+~~~
+Para configura el broker es necesario establecer una usuaria y contraseña, así como la apertura de un puerto de escucha:
 
+~~~
+# Crear usuaria y contraseña
+sudo mosquitto_passwd -c /etc/mosquitto/passwd mi_usuario
+
+# Permisos correctos (el broker corre como usuario mosquitto)
+sudo chown mosquitto:mosquitto /etc/mosquitto/passwd
+sudo chmod 0600 /etc/mosquitto/passwd
+~~~
+Y en el archivo de configuración _/etc/mosquitto/conf.d/network.conf_ se pone
+
+~~~
+listener 1883
+allow_anonymous false
+password_file /etc/mosquitto/passwd   
+~~~
+
+Ese mismo usuario y contraseña, serán los que se definan en node red y en el código de los nodos que se comuniquen con el broker mediante MQTT
+
+### Node Red
+La instalación de este servicio se hace mediante un script que está disponible en el enlace _https://github.com/node-red/linux-installers/releases/latest/download/install-update-nodered-deb_
+
+Este script, va realizando preguntas y ya se encarga de descargar construír e instalar todo lo necesario para arrancar el servicio
+~~~
+sudo systemctl enable nodered.service
+~~~
+Se puede acceder al servicio desde cualquier equipo de la red en la dirección _http://<IP-de-la-Pi>:1880_
+Para integrar el servicio de Node Red con Mosquitto, se puede hacer en el panel o mediante los comandos
+~~~
+cd ~/.node-red
+node-red-dashboard
+npm install node-red-contrib-mqtt
+~~~
