@@ -112,8 +112,10 @@ Y en el archivo de configuración _/etc/mosquitto/conf.d/network.conf_ se pone
 
 ~~~
 listener 1883
-allow_anonymous false
+allow_anonymous true
 ~~~
+Posteriormente se configurará autenticación mediante usuario y contraseña, pero para las pruebas actuales omitimos esa configuración.
+
 <!-- password_file /etc/mosquitto/passwd 
 
 Ese mismo usuario y contraseña, serán los que se definan en node red y en el código de los nodos que se comuniquen con el broker mediante MQTT -->
