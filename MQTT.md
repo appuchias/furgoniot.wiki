@@ -52,9 +52,9 @@ Datos de conexión con el broker:
       Comandos admitidos:
        * mensaje de texto para publicar en pantalla led
   * publicaciones:
-    * _furgoniot/iluminacion/tiltx/_
+    * _furgoniot/inclinacion/tiltx/_
       valor publicado:
         * numero entero: inclinación en grados positiva o negativa con respecto al eje partes trasera y delantera
-    * _furgoniot/iluminacion/tilty/_
+    * _furgoniot/inclinacion/tilty/_
       valor publicado:
         * numero entero: inclinación en grados positiva o negativa con respecto al eje partes derecha e izquierda
