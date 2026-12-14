@@ -18,7 +18,7 @@ El proyecto consiste en un sistema IoT para automatizar el mantenimiento de una 
 
  - 2 sensores de temperatura y humedad (interior y exterior)
  - Sensor de CO2 (usaremos el SCD30 del que ya disponemos)
- - Servo para regular la apertura.
+ - Relé para encender un ventilador.
 
 #### Regulación de la iluminación
 
