@@ -46,6 +46,9 @@ Datos de conexión con el broker:
     * _furgoniot/iluminacion/lux/_
       valor publicado:
         * numero entero: iluminaciń medida en lux
+    * _furgoniot/iluminacion/pos_
+      valor publicado:
+        * string: coordenadas x e y da posición gps (formato -> 43.380486, -8.489106)
 ### Nodo inclinación:
   * subscriciones:
     * _furgoniot/inclinacion/set/info_
