@@ -129,9 +129,15 @@ sudo systemctl enable nodered.service
 ~~~
 
 Se puede acceder al servicio desde cualquier equipo de la red en la dirección _http://furgoniot-rpi:1880_
+<img width="1392" alt="Screenshot_2026-12-12_12-43-27" src="https://github.com/user-attachments/assets/55794ed8-20b7-40e1-9203-19b382ed8360" />
+
+
 Para integrar el servicio de Node Red con Mosquitto, se puede hacer en el panel o mediante los comandos
 ~~~
 cd ~/.node-red
 node-red-dashboard
 npm install node-red-contrib-mqtt
 ~~~
+
+Finalmente, comprobamos que ambos servicios estén activos:
+<img width="1149" alt="Screenshot_2026-12-12_12-42-27" src="https://github.com/user-attachments/assets/af1250a9-7f89-4ecb-8afd-d5e1c8b2a7c3" />
