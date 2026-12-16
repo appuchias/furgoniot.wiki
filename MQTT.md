@@ -3,7 +3,7 @@ Las comunicaciones de los dispositivos se realizarán mediante el protocolo MQTT
 
 ## Broker
 Se dispone de 2 brokers de MQTT para tener respaldo y aprovechar la proximidad en la red. El más próximo, está instalado en un servidor local (raspberry) que se encuentra en la misma red que los nodos, evitando tener que enrutar los mensajes. El segundo está desplegado en la nube con equipo servidor de características superiores al local.
-Los nodos intentan siempre comunicarse a través del broker local primero y si, tras 5 intentos, no logran la conexión, se conectan con el cloudlet. No es preciso establecer diferentes prioridades para distintas tareas, ya que es posible, siendo un vehículo en moviento o en zonas sin cobertura, que siempre sea más favorable o imprescindible, conectarse con el que se encuentra en la misma red que los nodos.
+Los nodos intentan siempre comunicarse a través del broker local primero y si, tras 5 intentos, no logran la conexión, se conectan con el cloudlet. No es preciso establecer diferentes prioridades para distintas tareas, ya que es posible, siendo un vehículo en moviento o en zonas sin cobertura, que siempre sea más favorable o imprescindible, conectarse con el que se encuentra en la misma red que los nodos. Además, tanto las actuaciones sobre los nodos como las lecturas de datos de los mismos, se procesarán en la mayor parte de los casos en el servidor local, no necesitando acceder a la información o modificando estados de los nodos desde una ubicación remota.
 Datos de conexión con el broker:
 * Dirección del broker: _10.0.0.25_(red local ip de servidor); _192.168.1.139_(cloudlet)
 * Puerto: 1883
