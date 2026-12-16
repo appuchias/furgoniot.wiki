@@ -2,8 +2,9 @@
 Las comunicaciones de los dispositivos se realizarán mediante el protocolo MQTT. En este documento se recogen las configuraciones relevantes del sistema.
 
 ## Broker
+Se dispone de 2 brokers de MQTT para tener respaldo y aprovechar la proximidad en la red. El más próximo, está instalado en un servidor local (raspberry) que se encuentra en la misma red que los nodos, evitando tener que enrutar los mensajes. El segundo está desplegado en la nube con equipo servidor de características superiores al local.
 Datos de conexión con el broker:
-* Dirección del broker: _10.20.29.74_(rede local ip de servidor)
+* Dirección del broker: _10.20.29.74_(red local ip de servidor); _
 * Puerto: 1883
 
 ## Topics
